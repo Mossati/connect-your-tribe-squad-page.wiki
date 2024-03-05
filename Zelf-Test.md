@@ -63,5 +63,6 @@ bij het renderen van een pagina
 opslaan in de REST API
 **2 punten**
 
+## Eindresultaat
 Ik heb een score van 59 punten, ik vind dat ik Node.js best redelijk begrijp ik moet alleen leren wat de nodige functies zijn maar het is in het algemeen
 heel erg identiek aan PHP waar ik al ervaring mee heb dus dat maakt het best makkelijk.
