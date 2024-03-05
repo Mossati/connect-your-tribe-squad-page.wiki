@@ -62,3 +62,6 @@ bij het renderen van een pagina
 25. Ik kan formulier data die is ge-POST door middle van een PATCH HTTP_REQUEST 
 opslaan in de REST API
 **2 punten**
+
+Ik heb een score van 59 punten, ik vind dat ik Node.js best redelijk begrijp ik moet alleen leren wat de nodige functies zijn maar het is in het algemeen
+heel erg identiek aan PHP waar ik al ervaring mee heb dus dat maakt het best makkelijk.
