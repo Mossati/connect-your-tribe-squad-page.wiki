@@ -22,33 +22,36 @@ Dit zouden we volgende keer wel beter kunnen doen zodat we ook beter kunnen werk
 
 **Alisa**
 
-Tops:
+* Tops:
 
 Goeie ideeën en mooie ontwerpen
 Duidelijke vooruitgang in je codeerskills
-Tips:
+
+* Tips:
 
 Vraag aan je teamgenoten om hulp als je vastloopt
 Probeer mobile first te werken
 
 **Kaan**
 
-Tops:
+* Tops:
 
 Nette en georganiseerde code geschreven
 Eindresultaat ziet er goed uit
-Tips:
+
+* Tips:
 
 Probeer netter te schetsen
 Zorg voor helderdere communicatie
 
 **Mohammed**
 
-Tops:
+* Tops:
 
 Netjes gewerkt en mooi eind resultaat geleverd
 Je bent goed bezig met NodeJS
-Tips:
+
+* Tips:
 
 Anderen helpen bij moeilijke serverside code
 Soms iets minder zelfstandig werken
