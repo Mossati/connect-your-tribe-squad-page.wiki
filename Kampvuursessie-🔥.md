@@ -17,3 +17,38 @@ en hebben extra functie toegevoegd.
 ## Algemeen
 De samenwerking ging redelijk goed aan het begin maar nadat we de ontwerpen moesten samenvoegen tot 1 website is de samenwerking wat minder geworden en hebben we niet goed gecommuniceerd hoe we verder gaan werken.
 Dit zouden we volgende keer wel beter kunnen doen zodat we ook beter kunnen werken.
+
+## Tips & Tops
+
+**Alisa**
+
+Tops:
+
+Goeie ideeën en mooie ontwerpen
+Duidelijke vooruitgang in je codeerskills
+Tips:
+
+Vraag aan je teamgenoten om hulp als je vastloopt
+Probeer mobile first te werken
+
+**Kaan**
+
+Tops:
+
+Nette en georganiseerde code geschreven
+Eindresultaat ziet er goed uit
+Tips:
+
+Probeer netter te schetsen
+Zorg voor helderdere communicatie
+
+**Mohammed**
+
+Tops:
+
+Netjes gewerkt en mooi eind resultaat geleverd
+Je bent goed bezig met NodeJS
+Tips:
+
+Anderen helpen bij moeilijke serverside code
+Soms iets minder zelfstandig werken
